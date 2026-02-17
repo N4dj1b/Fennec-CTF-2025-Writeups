@@ -1,3 +1,3 @@
-# Fennec-CTF-2025-Writeups
+# Fennec-CTF-2026-Writeups
 
 **3rd Place**
